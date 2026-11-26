@@ -1,51 +1,82 @@
-
 <h1 align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=24&duration=3500&pause=1000&color=F7A428&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Medhini;I+build+and+deploy+things+on+the+cloud;Learning+something+new+every+week)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=24&duration=3500&pause=1000&color=F7A428&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Medhini;Cloud+and+DevOps+engineer+in+the+making;Containers%2C+CI%2FCD+and+Google+Cloud;Automate.+Deploy.+Monitor.)](https://git.io/typing-svg)
 
 </h1>
 
 <p align="center">
-  Information Technology student from Koppa, Karnataka, working towards a career in Cloud and DevOps.
+  Information Technology student from Koppa, Karnataka. I build applications, then build the pipelines, containers and checks that keep them running.
 </p>
 
 ---
 
-### A little about me
+### What I am focused on
 
-I like taking an idea all the way from a blank file to something running on the internet. Most of my time goes into figuring out how to make that last step smooth: containers, pipelines, and keeping things up when they break.
+- Building automated CI/CD pipelines and containerized deployments
+- Google Cloud: Compute Engine, Cloud Run, Cloud Functions, and going deeper into Kubernetes
+- Reliability basics: health checks, restart policies, caching with fallbacks, load testing
+- DevOps intern, automating build and deployment workflows for Flutter mobile apps
 
-Away from the keyboard, I am a Bharatanatyam dancer and a Carnatic music student. I also run Berukodige Farm with my father, a plant nursery where I am slowly building a tech product for nursery management. We share what we learn on our YouTube channel.
+### How I ship software
 
-### What I am up to right now
+This is the pipeline behind Vyamir, my weather intelligence platform.
 
-- Working as a DevOps intern, building and testing Flutter apps with automated build pipelines
-- Going deeper into Kubernetes and Google Cloud
-- Building a nursery management product for Berukodige Farm
-- Helping women in my region get started in tech as a Women Techmakers Ambassador
+```mermaid
+flowchart LR
+    A[Push to main] --> B[GitHub Actions]
+    B --> C[flake8 lint]
+    C --> D[pytest]
+    D --> E[Render Blueprint<br/>builds Docker image]
+    E --> F[Deploy to production]
+    F --> G[Container health check<br/>every 30 seconds]
+```
 
-### Things I have built
+### DevOps practices, and where to see them
+
+| Practice | Where to see it |
+|---|---|
+| CI that gates deployment (lint and tests before deploy) | [Vyamir](https://github.com/medhinibr/Vyamir): `.github/workflows/deploy.yml` |
+| Multi-stage Docker builds | [Vyamir](https://github.com/medhinibr/Vyamir), [gitops-resilience-simulator](https://github.com/medhinibr/gitops-resilience-simulator) |
+| Small production image (Alpine and Nginx) with base-image patching | [gitops-resilience-simulator](https://github.com/medhinibr/gitops-resilience-simulator): `Dockerfile` |
+| Redis caching with an in-memory fallback | [Vyamir](https://github.com/medhinibr/Vyamir): `backend/cache.py` |
+| Health checks and restart-on-failure policies | [Vyamir](https://github.com/medhinibr/Vyamir): `Dockerfile`, `render.yaml` |
+| Load testing | [Vyamir](https://github.com/medhinibr/Vyamir): `locustfile.py` |
+| Declarative infrastructure (Render Blueprints) | [Vyamir](https://github.com/medhinibr/Vyamir): `render.yaml` |
+| Serverless deployment on Vercel | [Nivarya_Setu](https://github.com/medhinibr/Nivarya_Setu): `vercel.json` |
+| Chaos engineering demo: random failure and self-healing simulation | [gitops-resilience-simulator](https://github.com/medhinibr/gitops-resilience-simulator) |
+
+### Projects
 
 <p>
   <a href="https://github.com/medhinibr/Vyamir"><img src="https://github-readme-stats.vercel.app/api/pin/?username=medhinibr&repo=Vyamir&hide_border=true" alt="Vyamir" /></a>
-  <a href="https://github.com/medhinibr/Nivarya_Setu"><img src="https://github-readme-stats.vercel.app/api/pin/?username=medhinibr&repo=Nivarya_Setu&hide_border=true" alt="Nivarya_Setu" /></a>
+  <a href="https://github.com/medhinibr/gitops-resilience-simulator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=medhinibr&repo=gitops-resilience-simulator&hide_border=true" alt="gitops-resilience-simulator" /></a>
 </p>
 <p>
-  <a href="https://github.com/medhinibr/gitops-resilience-simulator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=medhinibr&repo=gitops-resilience-simulator&hide_border=true" alt="gitops-resilience-simulator" /></a>
+  <a href="https://github.com/medhinibr/Nivarya_Setu"><img src="https://github-readme-stats.vercel.app/api/pin/?username=medhinibr&repo=Nivarya_Setu&hide_border=true" alt="Nivarya_Setu" /></a>
   <a href="https://github.com/medhinibr/Ed-Wise"><img src="https://github-readme-stats.vercel.app/api/pin/?username=medhinibr&repo=Ed-Wise&hide_border=true" alt="Ed-Wise" /></a>
 </p>
 
-### What I work with
+### Toolbox
 
-![Python](https://img.shields.io/badge/python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+**Cloud and platforms**
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medhinibr&layout=compact&hide_border=true" alt="Top languages" />
-</p>
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Render](https://img.shields.io/badge/render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-### Let's talk
+**Containers and CI/CD**
 
-I am happy to chat about cloud, DevOps, women in tech, or opportunities.
+![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+
+**Languages, frameworks and data**
+
+![Python](https://img.shields.io/badge/python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Beyond the terminal
+
+Bharatanatyam and Carnatic music keep me balanced. I also run Berukodige Farm, a plant nursery where I am building a tech product for nursery management, and share what we learn on our YouTube channel, Farmerly Note on Flowers.
+
+### Let's connect
+
+I am looking for entry-level Cloud and DevOps opportunities and happy to talk shop.
 
 <a href="https://www.linkedin.com/in/br-medhini/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
 <a href="https://medhini-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/portfolio-%23121011.svg?&style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio" /></a>

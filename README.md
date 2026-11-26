@@ -72,7 +72,7 @@ flowchart LR
 
 ### Beyond the terminal
 
-Bharatanatyam and Carnatic music keep me balanced. I also run Berukodige Farm, a plant nursery where I am building a tech product for nursery management, and share what we learn on our YouTube channel, Farmerly Note on Flowers.
+Bharatanatyam and Carnatic music keep me balanced. I also run Berukodige Farm, a plant nursery where I am building a tech product for nursery management, and share what we learn on our YouTube channel.
 
 ### Let's connect
 

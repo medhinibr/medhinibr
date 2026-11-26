@@ -15,7 +15,7 @@
 
 I like taking an idea all the way from a blank file to something running on the internet. Most of my time goes into figuring out how to make that last step smooth: containers, pipelines, and keeping things up when they break.
 
-Away from the keyboard, I am a Bharatanatyam dancer and a Carnatic music student. I also run Berukodige Farm with my father, a plant nursery where I am slowly building a tech product for nursery management. We share what we learn on our YouTube channel, Farmerly Note on Flowers.
+Away from the keyboard, I am a Bharatanatyam dancer and a Carnatic music student. I also run Berukodige Farm with my father, a plant nursery where I am slowly building a tech product for nursery management. We share what we learn on our YouTube channel.
 
 ### What I am up to right now
 
